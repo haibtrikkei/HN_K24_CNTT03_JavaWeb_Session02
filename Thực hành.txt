@@ -1,0 +1,17 @@
+
+
+Bài tập:
+	Tạo ứng dụng Spring web mvc thực hiện các chức năng:
+	1. Hiển thị danh sách các cầu thủ ngay khi trang web được
+	   chạy.
+	2. Cho phép xem thông tin chi tiết của mỗi cầu thủ.
+	
+Thông tin cầu thủ bao gồm:
+- Mã cầu thủ
+- Họ tên
+- Giới tính: Kiểu boolean (hiển thị ra: Nam, Nữ)
+- Ngày sinh: Kiểu Date
+- Quê quán
+- Vị trí thi đấu
+- Câu lạc bộ
+- Lương

@@ -1,0 +1,14 @@
+
+1. Cài đặt plug in thư viện của bootstrap
+	- Click vào biểu tượng Setting (góc phải trên), hoặc vào File /Setting.
+	- Chọn Plug in
+	- Tab Marketplace gõ từ khoá: bootstrap 
+	- Install bootstrap 4 hoặc 5
+	- Restart lại IDE
+
+2. Sử dụng bootstrap (trong các trang view)
+	Gõ b4 + CTRL + Space + Enter
+	
+	- Sử dụng các thuộc tính class của bootstrap trong các thẻ html của view
+
+	
